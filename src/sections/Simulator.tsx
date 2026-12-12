@@ -194,7 +194,7 @@ export default function Simulator() {
     a.preload = "auto";
     a.onerror = () => { clipMissing.current = true; };
     a.onended = () => setAudioMode("idle");
-    a.src = `/media/calls/${sc.key}.mp3`;
+    a.src = `${import.meta.env.BASE_URL}media/calls/${sc.key}.mp3`;
     a.load();
     setPhase("ringing");
     timers.current.push(window.setTimeout(() => { setPhase("live"); playCaller(sc); }, 900));

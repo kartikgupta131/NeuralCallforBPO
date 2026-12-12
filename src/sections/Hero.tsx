@@ -8,7 +8,7 @@ import { Magnetic } from "../components/ui";
 
 // Local copy first (public/media/portrait.png); the hosted Runway copy is the fallback.
 const PORTRAIT = [
-  "/media/portrait.png",
+  `${import.meta.env.BASE_URL}media/portrait.png`,
   "https://dnznrvs05pmza.cloudfront.net/gemini/gemini-3-pro-image/images/8fc959ba-3321-4bb6-8476-eb70ee92793a/42e555e3-1517-4d99-827c-849e395c4973/Studio_portrait_photograph_of_a_fictional_young_woman_with_l.png?_jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXlIYXNoIjoiYmM3NzU4NTA1MDQ4NDQ4NiIsImJ1Y2tldCI6InJ1bndheS10YXNrLWFydGlmYWN0cyIsInN0YWdlIjoicHJvZCIsImV4cCI6MTc5NzI1MDAwMH0.XWTDQZ6hWCS8L7NxRVk3eFrK8v47fT0ZsfMAwFcyWW8",
 ];
 

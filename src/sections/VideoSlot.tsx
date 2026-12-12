@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { Reveal, SplitHeading } from "../components/ui";
 
-const SRC = "/media/paycheck-video.mp4";
+const SRC = `${import.meta.env.BASE_URL}media/paycheck-video.mp4`;
 
 export default function VideoSlot() {
   const [ok, setOk] = useState(false);
